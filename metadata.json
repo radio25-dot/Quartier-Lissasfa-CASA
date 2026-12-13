@@ -1,0 +1,6 @@
+{
+  "name": "Lissasfa Mémoires — Histoire & Culture à Casablanca",
+  "description": "Portail culturel, carte interactive du patrimoine et blog éditorial dédié au quartier Lissasfa à Casablanca, créé par Aziz MUSTAPHI, animateur radio et rédacteur web.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
